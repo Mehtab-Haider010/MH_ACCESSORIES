@@ -11,6 +11,11 @@ export default function Contact() {
     setLoading(true)
     setStatus(null)
 
+
+
+
+
+    // fhsjdhfksjdhgksljdhfwuileeyiotugerhlgueohirughwio4ueeeeee
     const form = e.currentTarget
     const name = form.name.value.trim()
     const email = form.email.value.trim()
